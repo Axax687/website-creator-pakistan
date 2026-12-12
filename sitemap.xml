@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
+  <url>
+    <loc>https://axax687.github.io/website-creator-pakistan/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <video:video>
+      <video:thumbnail_loc>https://axax687.github.io/website-creator-pakistan/video-poster.jpg</video:thumbnail_loc>
+      <video:title>Restaurant Online Ordering Website Demo — Order Seedha WhatsApp Par | Asim Digital Hub</video:title>
+      <video:description>Customer restaurant website par order karta hai, order seedha WhatsApp par aa jata hai. Asim Digital Hub — website creator Pakistan.</video:description>
+      <video:content_loc>https://axax687.github.io/website-creator-pakistan/order-demo.mp4</video:content_loc>
+      <video:duration>46</video:duration>
+      <video:publication_date>2026-12-12</video:publication_date>
+    </video:video>
+  </url>
+</urlset>
